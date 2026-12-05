@@ -11,3 +11,5 @@ The previous version of this file said to compile the source code with color mod
 
 For Modding:
 Yes, you can make mods of the game and distribute them. I may even try them out :)
+
+PLEASE DOWNLOAD "sourcecode.zip" THAT IS THE MOST UPDATED FILE
