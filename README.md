@@ -1,4 +1,5 @@
-This is a WORK IN PROGRESS GAME. This game is not finished yet, I am still actively working on it to this day.
+The game is almost finished yall, the game will release this christmas! I am still making some final tweaks, but this game will release VERY SOON! Just be a little more patient. :)
+
 Do not complain that there is a bug that takes you to level 1 when you die. That is intentional. It is literally the gimmick of the game.
 
 HOW TO SET UP:
