@@ -1,4 +1,4 @@
-The game is almost finished yall, the game will release this christmas! I am still making some final tweaks, but this game will release VERY SOON! Just be a little more patient. :)
+Merry Christmas! I hope you enjoy Don't Die and the other things you got :D
 
 Do not complain that there is a bug that takes you to level 1 when you die. That is intentional. It is literally the gimmick of the game.
 
