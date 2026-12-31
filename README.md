@@ -1,4 +1,4 @@
-Merry Christmas! I hope you enjoy Don't Die and the other things you got :D
+I just messed up BIG time (fixing it currently)
 
 Do not complain that there is a bug that takes you to level 1 when you die. That is intentional. It is literally the gimmick of the game.
 
